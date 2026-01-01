@@ -1,0 +1,115 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== BODY THEMES ===== */
+body.light {
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+body.dark {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 400px;
+    margin: 80px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+body.dark .container {
+    background: #2b2b2b;
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ===== FORM ===== */
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+body.dark input,
+body.dark select {
+    background: #444;
+    color: #fff;
+    border: 1px solid #666;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* ===== LINKS ===== */
+a {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== NAVIGATION (Dashboard) ===== */
+.nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.nav a {
+    display: inline-block;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+/* ===== MESSAGE ===== */
+.message {
+    text-align: center;
+    margin-bottom: 15px;
+    color: green;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 15px;
+}
